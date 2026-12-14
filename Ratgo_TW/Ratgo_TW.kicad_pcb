@@ -225,6 +225,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -613,7 +614,7 @@
 			(pintype "unspecified")
 			(uuid "77a06317-974c-4129-ad74-00f5d26a491a")
 		)
-		(model "/Users/trent/Documents/KiCad/easyeda2kicad/easyeda2kicad.3dshapes/SW-SMD_4P-L6.2-W6.2-H3.4-P4.00-LS6.8.step"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/SW-SMD_4P-L6.2-W6.2-H3.4-P4.00-LS6.8.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -853,7 +854,7 @@
 		(uuid "32f6a1e8-3b8b-42f4-a800-e36cb6582076")
 		(at 37.5 116.92 -90)
 		(property "Reference" "J2"
-			(at 9.08 3 0)
+			(at 9.08 3 180)
 			(layer "F.SilkS")
 			(uuid "ade0665c-8323-412b-b80d-b86a0a992874")
 			(effects
@@ -864,7 +865,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x03"
-			(at 0 4 -90)
+			(at 0 4 90)
 			(layer "F.Fab")
 			(uuid "6f95b9e5-da55-4301-a1a7-47d44919016d")
 			(effects
@@ -916,6 +917,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "99d31619-863a-415b-a285-4d3cca8e18d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Field6" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dbc4fdeb-82a3-4c63-a22d-707ee97f1db2")
 			(effects
 				(font
 					(size 1 1)
@@ -1129,7 +1143,7 @@
 			(uuid "9558d3a3-7181-42b1-b061-72c4fb5ba567")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 -90)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "9a9409bf-041a-4672-8292-376b9f02c017")
 			(effects
@@ -1172,9 +1186,9 @@
 			(pintype "unspecified")
 			(uuid "ef371279-30f5-4d90-99e4-10f54a3121c0")
 		)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/CONN-TH_DB5.08-LI-3P-MKDSN.wrl"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/CONN-TH_DB5.08-LI-3P-MKDSN.step"
 			(offset
-				(xyz 0 0.15 0)
+				(xyz 5.08 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -1257,6 +1271,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1479,6 +1494,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2142,9 +2158,9 @@
 			(pintype "input")
 			(uuid "5a20c2d4-137c-454e-b874-f525479bff72")
 		)
-		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/HDR2.54-M-LI-1X6P.wrl"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/HDR2.54-M-LI-1X6P.step"
 			(offset
-				(xyz 0 -0 0)
+				(xyz 6.35 -0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -2227,6 +2243,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2726,6 +2743,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -3114,7 +3132,7 @@
 			(pintype "unspecified")
 			(uuid "2f444be8-c88c-437e-a8e1-b8914eb1c763")
 		)
-		(model "/Users/trent/Documents/KiCad/easyeda2kicad/easyeda2kicad.3dshapes/SW-SMD_4P-L6.2-W6.2-H3.4-P4.00-LS6.8.step"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/SW-SMD_4P-L6.2-W6.2-H3.4-P4.00-LS6.8.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -3744,6 +3762,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4777,6 +4796,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5222,6 +5242,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5444,6 +5465,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)

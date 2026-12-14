@@ -1,0 +1,6 @@
+# Finder and KiCad machine-local state
+.DS_Store
+*.kicad_prl
+*.lck
+_autosave-*
+fp-info-cache

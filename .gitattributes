@@ -1,0 +1,3 @@
+
+# Preserve STEP assemblies byte-for-byte.
+*.step binary
